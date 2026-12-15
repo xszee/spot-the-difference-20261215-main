@@ -318,6 +318,13 @@ function drawFooter() {
   ctx.fillText(
     "Mouse: click a difference in either harbor   ·   Keys: arrows + Enter mark · Tab switches picture · H hint · R restart · 1–3 evenings",
     W / 2, H - 22);
+  if (state.combo >= 2 && !state.finished) {
+    ctx.fillStyle = "#ffd98a";
+    ctx.font = "italic 14px Georgia, serif";
+    ctx.fillText(
+      `Combo ×${state.combo} — next find earns +${(state.combo + 1) * 50} bonus points`,
+      W / 2, H - 4);
+  }
   if (state.finished) {
     ctx.fillStyle = "rgba(23,20,46,0.72)";
     ctx.fillRect(W / 2 - 330, H / 2 - 74, 660, 132);
