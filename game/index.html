@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Harbor — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="stage" width="1260" height="760"></canvas>
+  <nav id="toolbar" aria-label="Game controls">
+    <button id="hintBtn" type="button">🏮 Lantern hint (H)</button>
+    <button id="restartBtn" type="button">↺ Restart evening (R)</button>
+    <button id="nextBtn" type="button">Next evening → (N)</button>
+    <span id="toolbarNote">Three evenings · 10–12 differences each · wrong clicks cost 5 seconds</span>
+  </nav>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
